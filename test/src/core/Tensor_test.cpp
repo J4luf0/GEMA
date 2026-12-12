@@ -2496,39 +2496,3 @@ TEST(tensor_test, showDebug){
 
     //std::cout << "is formattable bitset: " << std::boolalpha << gema::is_formattable<std::bitset<4>> << std::endl;
 }
-
-/*//Our main <3 -----------------------------------------------------------------------------------------------------------------
-int main(){
-
-    cout << "\nStart testing.\n";
-    cout << "Testing Tensor.\n\n";
-
-    test_constructor_001();
-    test_constructor_002();
-    test_constructor_003();
-    test_constructor_004();
-    test_constructor_005();
-    test_operatorEquals_001();
-    test_operatorEquals_002();
-    test_operatorEquals_003();
-    test_setItem_001();
-    test_setItem_002();
-    test_setItem_003();
-    test_isEquilateral_001();
-    test_isEquilateral_002();
-    test_isEquilateral_003();
-    test_isEquilateral_004();
-    test_transposition_001();
-    test_transposition_002();
-    test_operatorAssign_001();
-    test_operatorAssign_002();
-    test_operatorAssign_003();
-    test_toString_001();
-    test_toString_002();
-    test_toString_003();
-    test_toString_004();
-
-    cout << "\nAll test done.\n";
-    
-    return 0;
-}*/
